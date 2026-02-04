@@ -1,0 +1,11 @@
+# Zero-Knowledge Proofs Project Dependencies
+# Install with: pip3 install -r requirements.txt
+
+# Part 2: 3-Coloring
+networkx>=3.0
+
+# Part 3: Electronic Voting
+lightecc>=0.0.4
+
+# Testing
+pytest>=7.0
